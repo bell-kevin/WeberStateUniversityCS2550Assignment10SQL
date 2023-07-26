@@ -46,7 +46,7 @@ INSERT INTO sections (
 );
 
 --3
-INSERT INTO registration (
+INSERT ALL INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -56,9 +56,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -68,9 +66,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -80,9 +76,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -92,9 +86,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -104,9 +96,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -116,9 +106,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -128,9 +116,7 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
-
-INSERT INTO registration (
+) INTO registration (
     studentid,
     sectionid,
     registrationdate,
@@ -140,7 +126,10 @@ INSERT INTO registration (
     20232012345,
     current_date,
     NULL
-);
+) SELECT
+      *
+  FROM
+      dual;
 
 --4
 
