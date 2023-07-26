@@ -46,4 +46,101 @@ INSERT INTO sections (
 );
 
 --3
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    2551,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    1664,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    4252,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    3564,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    2474,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    3954,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    3743,
+    20232012345,
+    current_date,
+    NULL
+);
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+) VALUES (
+    2024,
+    20232012345,
+    current_date,
+    NULL
+);
+
+--4
 
