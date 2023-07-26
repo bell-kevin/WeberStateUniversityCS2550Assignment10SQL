@@ -29,4 +29,21 @@ INSERT INTO professor (
 );
 
 --2
+INSERT INTO sections (
+    sectionid,
+    courseid,
+    sectionstartdate,
+    locationid,
+    professorid,
+    capacity
+) VALUES (
+    20232012345,
+    10521,
+    TO_DATE('11-JAN-2023 09:30', 'DD-MON-YYYY HH24:MI'),
+    8194,
+    9999,
+    30
+);
+
+--3
 
