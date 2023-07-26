@@ -131,5 +131,15 @@ INSERT ALL INTO registration (
   FROM
       dual;
 
+--SELECT
+--    s.studentid,
+--    s.firstname,
+--    s.lastname
+--FROM
+--         students s
+--    JOIN registration r ON s.studentid = r.studentid
+--WHERE
+--    r.sectionid = 20232012345;
+
 --4
 
