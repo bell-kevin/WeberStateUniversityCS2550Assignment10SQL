@@ -142,4 +142,12 @@ INSERT ALL INTO registration (
 --    r.sectionid = 20232012345;
 
 --4
-
+--SELECT
+--    studentid,
+--    firstname,
+--    lastname
+--FROM
+--    students
+--WHERE
+--        city = 'Aberdeen'
+--    AND state = 'ID';
