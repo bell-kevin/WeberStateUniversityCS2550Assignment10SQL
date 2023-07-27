@@ -247,3 +247,34 @@ ORDER BY
     firstname;
 
 --10
+SELECT
+    sec.courseid,
+    sec.sectionid,
+    loc.building,
+    loc.room,
+    COUNT(r.studentid) AS numstudents
+FROM
+         sections sec
+    JOIN location     loc ON sec.locationid = loc.locationid
+    LEFT JOIN registration r ON sec.sectionid = r.sectionid
+WHERE
+        sec.courseid = (
+            SELECT
+                courseid
+            FROM
+                courses
+            WHERE
+                    subjectcode = 'CS'
+                AND coursenumber = '2550'
+        )
+    AND loc.building = 'TE'
+GROUP BY
+    sec.courseid,
+    sec.sectionid,
+    loc.building,
+    loc.room
+ORDER BY
+    numstudents DESC,
+    sec.sectionid;
+
+--11
