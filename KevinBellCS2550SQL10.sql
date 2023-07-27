@@ -151,3 +151,22 @@ INSERT ALL INTO registration (
 --WHERE
 --        city = 'Aberdeen'
 --    AND state = 'ID';
+
+INSERT INTO registration (
+    studentid,
+    sectionid,
+    registrationdate,
+    finalclassgrade
+)
+    SELECT
+        s.studentid,
+        20232012345,
+        sysdate,
+        NULL
+    FROM
+        students s
+    WHERE
+            s.city = 'Aberdeen'
+        AND s.state = 'ID';
+
+--5
