@@ -307,3 +307,43 @@ ORDER BY
     c.coursenumber;
 
 --12
+SELECT DISTINCT
+    p.professorid,
+    p.firstname,
+    p.lastname,
+    c.subjectcode  AS subj,
+    c.coursenumber AS cours
+FROM
+         professor p
+    JOIN sections sec ON p.professorid = sec.professorid
+    JOIN courses  c ON sec.courseid = c.courseid
+WHERE
+        sec.courseid = (
+            SELECT
+                courseid
+            FROM
+                courses
+            WHERE
+                    subjectcode = 'CS'
+                AND coursenumber = '2550'
+        )
+    AND NOT EXISTS (
+        SELECT
+            1
+        FROM
+            sections s
+        WHERE
+                p.professorid = s.professorid
+            AND s.courseid NOT IN (
+                SELECT
+                    courseid
+                FROM
+                    courses
+                WHERE
+                        subjectcode = 'CS'
+                    AND coursenumber = '2550'
+            )
+    )
+ORDER BY
+    p.lastname,
+    p.firstname;
