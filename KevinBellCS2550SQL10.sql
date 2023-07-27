@@ -200,3 +200,22 @@ WHERE
     );
 
 --8
+SELECT
+    s.firstname,
+    s.lastname,
+    COUNT(r.sectionid) AS numsections
+FROM
+    students     s
+    LEFT JOIN registration r ON s.studentid = r.studentid
+    LEFT JOIN sections     sec ON r.sectionid = sec.sectionid
+WHERE
+        s.city = 'Rawlins'
+    AND s.state = 'WY'
+GROUP BY
+    s.firstname,
+    s.lastname
+ORDER BY
+    s.lastname,
+    s.firstname;
+
+--9
