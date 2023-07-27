@@ -175,3 +175,13 @@ SET
     phone = '8016267025'
 WHERE
     professorid = 9999;
+
+--6
+UPDATE students
+SET
+    tuitionbalance = 0
+WHERE
+        city = 'Cody'
+    AND state = 'WY';
+
+--7
