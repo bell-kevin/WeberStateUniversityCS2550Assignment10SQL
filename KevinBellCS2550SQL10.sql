@@ -278,3 +278,32 @@ ORDER BY
     sec.sectionid;
 
 --11
+SELECT
+    c.subjectcode      AS subj,
+    c.coursenumber     AS cours,
+    loc.building       AS bu,
+    loc.room           AS room,
+    sec.sectionid,
+    COUNT(r.studentid) AS numstudents
+FROM
+         sections sec
+    JOIN courses      c ON sec.courseid = c.courseid
+    JOIN location     loc ON sec.locationid = loc.locationid
+    LEFT JOIN registration r ON sec.sectionid = r.sectionid
+WHERE
+        loc.building = 'TE'
+    AND loc.room = '103C'
+GROUP BY
+    c.subjectcode,
+    c.coursenumber,
+    loc.building,
+    loc.room,
+    sec.sectionid
+HAVING
+    COUNT(r.studentid) >= 9
+ORDER BY
+    numstudents DESC,
+    c.subjectcode,
+    c.coursenumber;
+
+--12
