@@ -219,3 +219,31 @@ ORDER BY
     s.firstname;
 
 --9
+SELECT
+    firstname,
+    lastname,
+    phone
+FROM
+    professor
+WHERE
+    professorid IN (
+        SELECT
+            professorid
+        FROM
+            sections
+        WHERE
+            courseid = (
+                SELECT
+                    courseid
+                FROM
+                    courses
+                WHERE
+                        subjectcode = 'CS'
+                    AND coursenumber = '2550'
+            )
+    )
+ORDER BY
+    lastname,
+    firstname;
+
+--10
