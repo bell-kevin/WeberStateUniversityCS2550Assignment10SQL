@@ -185,3 +185,18 @@ WHERE
     AND state = 'WY';
 
 --7
+UPDATE sections
+SET
+    capacity = 50
+WHERE
+    courseid IN (
+        SELECT
+            courseid
+        FROM
+            courses
+        WHERE
+                subjectcode = 'CS'
+            AND coursenumber = '2550'
+    );
+
+--8
