@@ -170,3 +170,8 @@ INSERT INTO registration (
         AND s.state = 'ID';
 
 --5
+UPDATE professor
+SET
+    phone = '8016267025'
+WHERE
+    professorid = 9999;
